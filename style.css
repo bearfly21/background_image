@@ -1,0 +1,36 @@
+*{
+    margin: 0;
+}
+
+.main{
+    width: 100%;
+    height: 100vh;
+    background-image: url(./forestbridge.jpg);
+    background-repeat: no-repeat;
+    background-size: cover;
+    background-position: 100% 50%;
+    color: aliceblue;
+    display: flex;
+    flex-direction: column;
+    justify-content:space-between;
+}
+.center{
+   align-self: center;
+   text-align: center;
+   width: 30%;
+}
+h1{
+    font-size: 60px;
+}
+p{
+    font-size: 30px;
+}
+a{
+    text-decoration: none;
+    color: aliceblue;
+}
+hr{
+    width: 50%;
+    margin:15px auto;
+
+}
